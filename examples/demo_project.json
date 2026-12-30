@@ -1,0 +1,70 @@
+{
+  "format": "loopforge",
+  "version": 1,
+  "systems": [
+    {
+      "name": "Third-order lag",
+      "num": "1",
+      "den": "s^3+3s^2+3s+1"
+    },
+    {
+      "name": "Second-order",
+      "num": "1",
+      "den": "s^2+3s+2"
+    },
+    {
+      "name": "DC motor position",
+      "num": "1",
+      "den": "s^3+6s^2+5s"
+    },
+    {
+      "name": "Lightly damped",
+      "num": "4",
+      "den": "s^2+0.4s+4"
+    },
+    {
+      "name": "Unstable pole",
+      "num": "1",
+      "den": "s-1"
+    },
+    {
+      "name": "State-space second order",
+      "A": "0 1; -2 -3",
+      "B": "0; 1",
+      "C": "1 0",
+      "D": "0"
+    }
+  ],
+  "tuning": null,
+  "shown": [
+    "Uncontrolled",
+    "PID"
+  ],
+  "controllers": {
+    "P": {
+      "kp": 2,
+      "ki": 0,
+      "kd": 0
+    },
+    "PI": {
+      "kp": 2,
+      "ki": 1,
+      "kd": 0
+    },
+    "PID": {
+      "kp": 3,
+      "ki": 2,
+      "kd": 1
+    },
+    "PID auto": null
+  },
+  "settings": {
+    "duration": 0,
+    "samples": 2000,
+    "dist_kind": "none",
+    "dist_mag": 0.5,
+    "dist_time": 5,
+    "noise_std": 0,
+    "seed": 0
+  }
+}
